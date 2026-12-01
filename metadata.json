@@ -1,0 +1,6 @@
+{
+  "name": "AcmeCloud Guard",
+  "description": "Two-layer guardrail support assistant, token/cost telemetry console, and 12-case evaluation benchmark powered by Firebase AI Logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
